@@ -2,7 +2,7 @@ papers:
 
   - title: "MINTEVAL: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems"
     authors: "<b><u>Hyunji Lee</u></b>*, Justin Chih-Yao Chen*, Joykirat Singh, Zaid Khan, Elias Stengel-Eskin, Mohit Bansal"
-    venue: "Preprint"
+    venue: "NeurIPS 2026"
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2605.18565"
     selected: y
@@ -16,7 +16,7 @@ papers:
 
   - title: "AVSD: Adaptive-View Self-Distillation by Balancing Consensus and Teacher-Specific Privileged Signals"
     authors: "Duy Nguyen, Hanqi Xiao, Archiki Prasad, Zaid Khan, Anirban Das, Austin Zhang, Sambit Sahu, <b><u>Hyunji Lee</u></b>, Elias Stengel-Eskin, Mohit Bansal"
-    venue: "Preprint"
+    venue: "NeurIPS 2026"
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2605.20643"
     selected: y
