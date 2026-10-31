@@ -1,5 +1,19 @@
 papers:
 
+  - title: "Balancing Memory Pathways: Analyzing and Improving Memory Utilization in Hybrid LMs"
+    authors: "<b><u>Hyunji Lee</u></b>, Joykirat Singh, Zaid Khan, Justin Chih-Yao Chen, Elias Stengel-Eskin, Alessandro Sordoni, Arman Cohan, Mohit Bansal"
+    venue: "Preprint"
+    year: "2026"
+    paper_pdf: "https://arxiv.org/abs/2610.06750"
+    selected: y
+
+  - title: "Defending Against Dormant Poisoning Attacks Across Language and Multimodal Agents"
+    authors: "Wonjun Lee, Vaidehi Patil, Zaid Khan, Yue Zhang, <b><u>Hyunji Lee</u></b>, Suhyun Kim, Mohit Bansal"
+    venue: "Preprint"
+    year: "2026"
+    paper_pdf: "https://arxiv.org/abs/2610.24379"
+    selected: y
+
   - title: "MINTEVAL: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems"
     authors: "<b><u>Hyunji Lee</u></b>*, Justin Chih-Yao Chen*, Joykirat Singh, Zaid Khan, Elias Stengel-Eskin, Mohit Bansal"
     venue: "NeurIPS 2026"
