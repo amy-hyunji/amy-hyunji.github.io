@@ -40,15 +40,6 @@ $(document).ready(function() {
     });
   }
 
-  // Email icon: click/tap toggles the tooltip; clicking elsewhere closes it
-  $('.email-toggle').on('click', function(e) {
-    e.stopPropagation();
-    $(this).toggleClass('open');
-  });
-  $document.on('click', function() {
-    $('.email-toggle').removeClass('open');
-  });
-
   function openPopover(e) {
     e.preventDefault()
     closePopover();

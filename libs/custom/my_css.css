@@ -374,37 +374,6 @@ h4 {
   color: #33C3F0;
 }
 
-/* Email tooltip: shown on hover, or kept open after a click/tap */
-.email-tooltip {
-  display: none;
-  position: absolute;
-  top: 115%;
-  right: 0;
-  white-space: nowrap;
-  background: #222;
-  color: #fff;
-  font-size: 1.3rem;
-  letter-spacing: 0;
-  padding: 6px 10px;
-  border-radius: 4px;
-  z-index: 100;
-}
-
-.email-tooltip::before {
-  content: "";
-  position: absolute;
-  top: -5px;
-  right: 7px;
-  border-width: 0 5px 5px 5px;
-  border-style: solid;
-  border-color: transparent transparent #222 transparent;
-}
-
-.email-toggle:hover .email-tooltip,
-.email-toggle.open .email-tooltip {
-  display: block;
-}
-
 @media (max-width: 549px) {
   .site-topbar {
     display: block;
@@ -433,6 +402,11 @@ h4 {
   color: #666;
   font-size: 1.6rem;
   margin-bottom: 18px;
+}
+
+.site-sep {
+  color: #bbb;
+  margin: 0 4px;
 }
 
 /* ================ About (photo floated right, text wraps) ================ */
