@@ -46,7 +46,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2607.21155"
     selected: y
-    tags: [datasets]
+    tags: [systems]
 
   - title: "EgoMemReason: A Memory-Driven Reasoning Benchmark for Long-Horizon Egocentric Video Understanding"
     authors: "Ziyang Wang*, Yue Zhang*, Shoubin Yu, Ce Zhang, Zengqi Zhao, Jaehong Yoon,  <b><u>Hyunji Lee</u></b>, Gedas Bertasius, Mohit Bansal"
