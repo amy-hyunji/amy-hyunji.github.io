@@ -2,25 +2,26 @@
 layout: default
 ---
 
-<!-- Navigation -->
-<div class="navbar-spacer"></div>
-<nav class="navbar">
-  <div class="container">
-    <ul class="navbar-list">
-      <li class="navbar-item"><a class="navbar-link" href="#about">About</a></li>
-      <li class="navbar-item"><a class="navbar-link" href="#publications">Publications</a></li>
-      <li class="navbar-item"><a class="navbar-link" href="{{ site.baseurl }}/cv.html">Vitæ</a></li>
-    </ul>
+<!-- ========== About (photo floated right, text wraps) ========== -->
+<div class="docs-section about-section" id="about">
+  <img class="profile-img" src="{{ site.baseurl }}{{ site.data.main_info.profile_pic }}" alt="{{ site.data.main_info.name }}">
+  <h1 class="site-name">{{ site.data.main_info.name }}</h1>
+  <p class="site-title">{{ site.data.main_info.title }}</p>
+  <div class="job-market-notice">
+    <b>I am on the job market this year!</b>
   </div>
-</nav>
 
-<!-- ========== About ========== -->
-<div class="docs-section" id="about">
-  <h5>About</h5>
-  Hello! I am a postdoctoral research associate at UNC working with <a href='https://www.cs.unc.edu/~mbansal' target='_blank'>Mohit Bansal</a>. I completed my Ph.D. from <a href="https://gsai.kaist.ac.kr/" target='_blank'>KAIST AI</a>, where I was advised by <a href="https://seominjoon.github.io/" target='_blank'>Minjoon Seo</a>. 
-  My research focuses on developing and evaluating models and agentic systems that can adapt to dynamic, multimodal knowledge over long horizons. I am broadly interested in continual updates to parametric knowledge, coordination between parametric knowledge and evolving external knowledge through adaptive retrieval and memory, and understanding adaptation in real-world settings with evolving multimodal information and long-range dependencies.
+  Hello! I am a postdoctoral research associate at UNC working with <a href='https://www.cs.unc.edu/~mbansal' target='_blank'>Mohit Bansal</a>. I completed my Ph.D. from <a href="https://gsai.kaist.ac.kr/" target='_blank'>KAIST AI</a>, where I was advised by <a href="https://seominjoon.github.io/" target='_blank'>Minjoon Seo</a>.
+
+  <br><br>My research interest is building and evaluating AI models and agentic systems that find and use the right knowledge as it evolves across multiple sources.
+  I study this at three interconnected levels, across text and multimodal settings: (1) <b>AI systems</b> that retrieve external knowledge and coordinate its use across models, memory, and other agents; (2) <b>Models</b>, studying how they acquire and update internal knowledge and how it shapes their use of external evidence; and (3) <b>Datasets</b> that reveal where adaptation breaks down and turn realistic experience into training signals.  
+  My goal is to build AI that stays accurate, safe, and trustworthy as knowledge accumulates and changes over long horizons.
+  
+  <!-- My research focuses on developing and evaluating AI (models and agentic systems) that can adapt to dynamic, distributed knowledge over long horizons across modalities.
+  My research focuses on understanding model's internal knowledge, how they align and cooperate with external knowledge (e.g., retrieval, knowledge grounding), and building datasets to evaluate and train such weakness.
+  I am broadly interested in continual updates to parametric knowledge, coordination between parametric knowledge and evolving external knowledge through adaptive retrieval and memory, and understanding adaptation in real-world settings with evolving multimodal information and long-range dependencies. -->
  
-  <br><br>My research has been recognized through selection as an <a href="https://mlcommons.org/2026/05/2026-rising-stars/" target='_blank'>ML and Systems Rising Star</a>, a <a href="https://research.unc.edu/postdocs/current/funding/pare/" target='_blank'>UNC Postdoctoral Research Excellence Award</a>, Best Paper and Best Student Paper at KnowFM'25 and Knowledge-Augmented NLP'24, and a Qualcomm Innovation Fellowship Finalist'23.
+  <br><br>My research has been recognized through selection as an <a href="https://risingstars.cs.washington.edu/" target='_blank'>2026-2027 Rising Star in EECS</a>, <a href="https://mlcommons.org/2026/05/2026-rising-stars/" target='_blank'>ML and Systems Rising Star</a>, a <a href="https://research.unc.edu/postdocs/current/funding/pare/" target='_blank'>UNC Postdoctoral Research Excellence Award</a>, Best Paper and Best Student Paper at KnowFM'25 and Knowledge-Augmented NLP'24, and a Qualcomm Innovation Fellowship Finalist'23.
 
 <!--   
   I am interested in building a robust semi-parametric model that aligns with external knowledge modules thereby capitalizing on the strengths of both the model’s parametric knowledge space and external nonparametric knowledge space, aiming to achieve the optimal performance.
@@ -34,8 +35,8 @@ layout: default
   
   <!-- <br><br>Previously, I graduated with M.S. at the <a href="https://lklab.kaist.ac.kr/" target='_blank'>Language & Knowledge Lab</a> at KAIST, advised by <a href="https://seominjoon.github.io/" target='_blank'>Minjoon Seo</a>, and B.S. from <a href="https://www.kaist.ac.kr/en/" target='_blank'>KAIST</a> in computer science and electrical engineering (double major), where I was advised by <a href="https://mp2893.com/" target='_blank'>Edward Choi</a>.  -->
 
-  <br><br>I've previously interned at Microsoft Research (Summer 2025) with <a href="https://cs.mcgill.ca/~lpagec/" target='_blank'>Lucas Caccia</a>, <a href="https://www.microsoft.com/en-us/research/people/macote/" target='_blank'>Marc-Alexandre Côté</a>, <a href="https://xingdi-eric-yuan.github.io/" target='_blank'>Eric Xingdi Yuan</a>, and <a href="https://mila.quebec/en/directory/alessandro-sordoni" target='_blank'>Alessandro Sordoni</a>;Tencent AI (Winter 2024) with <a href="https://wyu97.github.io/" target='_blank'>Wenhao Yu</a>, <a href="https://mayer123.github.io/" target='_blank'>Kaixin Ma</a>, and <a href="https://panda0881.github.io/Hongming_Homepage/" target='_blank'>Hongming Zhang</a>; Adobe Research (Summer 2024) with <a href="https://david-yoon.github.io/" target='_blank'>David Seunghyun Yoon</a>, <a href="https://research.adobe.com/person/franck-dernoncourt/" target='_blank'>Franck Dernoncourt</a>, and <a href="https://sites.google.com/site/trungbuistanford/" target='_blank'>Trung Bui</a>; AI2 Semantic Scholar Team (Summer 2023) with <a href="https://kyleclo.com/" target='_blank'>Kyle Lo</a>, <a href="https://soldaini.net/" target='_blank'>Luca Soldaini</a>, and <a href="https://armancohan.com/" target='_blank'>Arman Cohan</a>. See my <a href="{{ site.baseurl }}/cv.html"><b>Vitæ page</b></a> for details.
-
+  <br><br>I've previously interned at Microsoft Research (Summer 2025) with <a href="https://cs.mcgill.ca/~lpagec/" target='_blank'>Lucas Caccia</a>, <a href="https://www.microsoft.com/en-us/research/people/macote/" target='_blank'>Marc-Alexandre Côté</a>, <a href="https://xingdi-eric-yuan.github.io/" target='_blank'>Eric Xingdi Yuan</a>, and <a href="https://mila.quebec/en/directory/alessandro-sordoni" target='_blank'>Alessandro Sordoni</a>;Tencent AI (Winter 2024) with <a href="https://wyu97.github.io/" target='_blank'>Wenhao Yu</a>, <a href="https://mayer123.github.io/" target='_blank'>Kaixin Ma</a>, and <a href="https://panda0881.github.io/Hongming_Homepage/" target='_blank'>Hongming Zhang</a>; Adobe Research (Summer 2024) with <a href="https://david-yoon.github.io/" target='_blank'>David Seunghyun Yoon</a>, <a href="https://research.adobe.com/person/franck-dernoncourt/" target='_blank'>Franck Dernoncourt</a>, and <a href="https://sites.google.com/site/trungbuistanford/" target='_blank'>Trung Bui</a>; AI2 Semantic Scholar Team (Summer 2023) with <a href="https://kyleclo.com/" target='_blank'>Kyle Lo</a>, <a href="https://soldaini.net/" target='_blank'>Luca Soldaini</a>, and <a href="https://armancohan.com/" target='_blank'>Arman Cohan</a>. See my <a href="{{ site.baseurl }}/{{ site.data.main_info.cv }}" target='_blank'><b>CV</b></a> for details.
+  <div style="clear: both"></div>
 </div>
 
 <!-- ========== Education ========== -->
@@ -63,150 +64,49 @@ layout: default
         </div>
 </div> -->
 
+<!-- ========== News ========== -->
+<div class="docs-section" id="news">
+  <h5>News</h5>
+  <ul class="news-list">
+    {% for item in site.data.news.news %}
+    <li>
+      <span class="news-date">[{{ item.date }}]</span>
+      <span class="news-content">{{ item.content }}</span>
+    </li>
+    {% endfor %}
+  </ul>
+</div>
+
 <!-- ========== PUBLICATIONS ========== -->
 <div class="docs-section" id="publications">
   <h5>Publications</h5>
 
-  <!-- <p>Most recent publications on <a href="{{ site.data.main_info.google_scholar }}" target="_blank">Google Scholar</a>.<br/> -->
-  </p>
+  {% assign selected_papers = site.data.publications.papers | where: "selected", "y" %}
+  {% assign systems_papers = selected_papers | where_exp: "paper", "paper.tags contains 'systems'" %}
+  {% assign models_papers = selected_papers | where_exp: "paper", "paper.tags contains 'models'" %}
+  {% assign datasets_papers = selected_papers | where_exp: "paper", "paper.tags contains 'datasets'" %}
 
-  <!-- <ul class="tab-nav">
-    <li><div class="button active" data-ref="#papers-selected">Selected</div></li>
-    <li><div class="button" data-ref="#papers-all">All</div></li>
-  </ul> -->  <div class="tab-content">
-    <div class="tab-pane active" id="papers-selected">
-      {% assign selected_papers = site.data.publications.papers | where: "selected", "y" %}
-      
-      <!-- Accepted Papers Section -->
-      <div class="publication-category">
-        <h6 class="category-header">Peer-Reviewed</h6>
-        {% assign accepted_papers = selected_papers | where_exp: "paper", "paper.venue != 'Preprint'" %}
-        {% assign accepted_by_year = accepted_papers | group_by: "year" | sort: "name" | reverse %}
-          {% for year_group in accepted_by_year %}
-          <div class="year-subsection">
-            <h6 class="year-subheader">{{ year_group.name }}</h6>
+  <ul class="tab-nav pub-tabs">
+    <li><div class="button active" data-ref="#papers-all">All</div></li>
+    <li><div class="button" data-ref="#papers-systems">AI Systems</div></li>
+    <li><div class="button" data-ref="#papers-models">Models</div></li>
+    <li><div class="button" data-ref="#papers-datasets">Datasets</div></li>
+  </ul>
 
-            {% for paper in year_group.items %}
-              <div class="paper">
-                <div class="row">
-                    <p class="title"><b>{{ paper.title }}</b></p>
-                    <p>{{ paper.authors }}</p>
-                    <p><i>{{ paper.venue }}</i></p>
-                    {% if paper.awards %}
-                      <p class="paper-awards"><i>{{ paper.awards }}</i></p>
-                    {% endif %}
-                    <div class="paper-buttons">
-                      {% if paper.paper_pdf %}
-                        <a class="button" href="{{ paper.paper_pdf }}" target="_blank">Paper</a>
-                      {% endif %}
-
-                      {% if paper.slides %}
-                        <a class="button" href="{{ paper.slides | prepend: site.baseurl }}" target="_blank">Slides</a>
-                      {% endif %}
-
-                      {% if paper.poster %}
-                        <a class="button" href="{{ paper.poster | prepend: site.baseurl }}" target="_blank">Poster</a>
-                      {% endif %}
-
-                      {% if paper.video %}
-                        <a class="button" href="{{ paper.video }}" target="_blank">Video</a>
-                      {% endif %}
-
-                      {% if paper.code %}
-                        <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
-                      {% endif %}
-                </div>
-              </div>
-            {% endfor %}
-          </div>
-        {% endfor %}
-      </div>
-
-      <!-- Preprints Section -->
-      <div class="publication-category">
-        <h6 class="category-header">Preprint</h6>
-        {% assign preprints = selected_papers | where: "venue", "Preprint" %}
-        {% assign preprints_by_year = preprints | group_by: "year" | sort: "name" | reverse %}
-          {% for year_group in preprints_by_year %}
-          <div class="year-subsection">
-            <h6 class="year-subheader">{{ year_group.name }}</h6>
-
-            {% for paper in year_group.items %}
-              <div class="paper">
-                <div class="row">
-                    <p class="title"><b>{{ paper.title }}</b></p>
-                    <p>{{ paper.authors }}</p>
-                    <p><i>{{ paper.venue }}</i></p>
-                    {% if paper.awards %}
-                      <p class="paper-awards"><i>{{ paper.awards }}</i></p>
-                    {% endif %}
-                    <div class="paper-buttons">
-                      {% if paper.paper_pdf %}
-                        <a class="button" href="{{ paper.paper_pdf }}" target="_blank">Paper</a>
-                      {% endif %}
-
-                      {% if paper.slides %}
-                        <a class="button" href="{{ paper.slides | prepend: site.baseurl }}" target="_blank">Slides</a>
-                      {% endif %}
-
-                      {% if paper.poster %}
-                        <a class="button" href="{{ paper.poster | prepend: site.baseurl }}" target="_blank">Poster</a>
-                      {% endif %}
-
-                      {% if paper.video %}
-                        <a class="button" href="{{ paper.video }}" target="_blank">Video</a>
-                      {% endif %}
-
-                      {% if paper.code %}
-                        <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
-                      {% endif %}
-                </div>
-              </div>
-            {% endfor %}
-          </div>
-        {% endfor %}
-      </div>
+  <div class="tab-content">
+    <div class="tab-pane active" id="papers-all">
+      {% include paper_list.html papers=selected_papers %}
     </div>
-
-    <!-- <div class="tab-pane" id="papers-all">
-      {% for paper in site.data.publications.papers %}
-        <div class="paper">
-          <div class="row">
-            <div class="four columns">
-              <div class="figure">
-                <img src="{{ paper.image }}" width="100%">
-              </div>
-            </div>
-            <div class="eight columns">
-              <p class="title"><b>{{ paper.title }}</b></p>
-              <p>{{ paper.authors }}</p>
-              <p><i>{{ paper.venue }}</i></p>
-              <div class="paper-buttons">
-                {% if paper.paper_pdf %}
-                  <a class="button" href="{{ paper.paper_pdf | prepend: site.baseurl }}" target="_blank">Paper</a>
-                {% endif %}
-
-                {% if paper.slides %}
-                  <a class="button" href="{{ paper.slides | prepend: site.baseurl }}" target="_blank">Slides</a>
-                {% endif %}
-
-                {% if paper.poster %}
-                  <a class="button" href="{{ paper.poster | prepend: site.baseurl }}" target="_blank">Poster</a>
-                {% endif %}
-
-                {% if paper.video %}
-                  <a class="button" href="{{ paper.video }}" target="_blank">Video</a>
-                {% endif %}
-
-                {% if paper.code %}
-                  <a class="button" href="{{ paper.code }}" target="_blank">Code</a>
-                {% endif %}
-              </div>
-            </div>
-          </div>
-        </div>
-    {% endfor %}
-    </div> -->
+    <div class="tab-pane" id="papers-systems">
+      {% include paper_list.html papers=systems_papers %}
+    </div>
+    <div class="tab-pane" id="papers-models">
+      {% include paper_list.html papers=models_papers %}
+    </div>
+    <div class="tab-pane" id="papers-datasets">
+      {% include paper_list.html papers=datasets_papers %}
+    </div>
+  </div>
 
 </div>
 

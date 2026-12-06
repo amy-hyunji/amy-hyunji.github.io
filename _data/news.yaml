@@ -1,82 +1,58 @@
 news:
+  - date: "Dec 2026"
+    content: "📄 I'll be presenting <a href='https://arxiv.org/abs/2605.18565' target='_blank'>MINTEval</a> (long-horizon agent memory under interference) and <a href='https://arxiv.org/abs/2605.20643' target='_blank'>AVSD</a> (self-distillation from privileged signals) at NeurIPS 2026 (Atlanta). Come say hi! 👋"
+
+  - date: "Nov 2026"
+    content: "🏆 Selected as a <a href='https://risingstars.cs.washington.edu/' target='_blank'>2026-2027 Rising Star in EECS</a>!"
+
+  - date: "Oct 2026"
+    content: "🏆 Received the <a href='https://research.unc.edu/postdocs/current/funding/pare/' target='_blank'>UNC Postdoctoral Award for Research Excellence</a> and gave a research talk at UNC Research Week on \"Adapting and Evaluating AI Systems under Evolving Knowledge\"."
+
+  - date: "Sep 2026"
+    content: "🗣️ Gave an invited talk at the POSTECH CSE/GSAI Seminar."
+
+  - date: "Jul 2026"
+    content: "🗣️ Gave a research talk on \"Online Adaptation to Continual Knowledge Streams\" at Cortiq Summit 2026: Agentic AI."
+
+  - date: "Jul 2026"
+    content: "📄 Two papers accepted to COLM 2026: <a href='https://arxiv.org/abs/2605.09874' target='_blank'>EgoMemReason</a>, which evaluates egocentric video understanding through memory-driven reasoning, and <a href='https://arxiv.org/abs/2604.11666' target='_blank'>Playing Along</a>, which learns a double-agent defender for multi-agent safety against belief steering via theory of mind."
+
+  - date: "May 2026"
+    content: "🏆 Selected as a <a href='https://mlcommons.org/2026/05/2026-rising-stars/' target='_blank'>2026 MLCommons ML and Systems Rising Star</a>!"
+
+  - date: "May 2026"
+    content: "📄 Two papers accepted to ICML 2026: <a href='https://arxiv.org/abs/2602.11509' target='_blank'>Multimodal Fact-Level Attribution</a>, which verifies whether each fact in a multimodal reasoning trace is actually supported by the evidence, and <a href='https://arxiv.org/abs/2509.24988' target='_blank'>Generalized Correctness Models</a>, calibrated and model-agnostic predictors of answer correctness learned from historical patterns."
+
+  - date: "May 2026"
+    content: "📄 <a href='https://arxiv.org/abs/2603.07392' target='_blank'>Can Large Language Models Keep Up?</a>, our benchmark for online adaptation to continual knowledge streams, is accepted to ACL 2026."
+
+  - date: "Jan 2026"
+    content: "📄 <a href='https://arxiv.org/abs/2510.26790' target='_blank'>Gistify!</a>, a lightweight evaluation of whether models understand a codebase well enough to reproduce a given execution in a single self-contained file, is accepted to ICLR 2026."
+
+  - date: "Jan 2026"
+    content: "📄 <a href='https://arxiv.org/abs/2506.15480' target='_blank'>Instruction Tuning with and without Context</a>, which shows that tuning with context better grounds model responses in the provided textual and visual evidence, is accepted to EACL 2026 (Oral)."
+
   - date: "Nov 2025"
-    content: "New preprint! <a href='https://arxiv.org/abs/2510.26790' target='_blank'>Gistify! Codebase-Level Understanding via Runtime Execution</a> introduces a lightweight, broadly applicable evaluation that tests whether models can reason at the codebase level."
+    content: "📄 New preprint! <a href='https://arxiv.org/abs/2510.26790' target='_blank'>Gistify! Codebase-Level Understanding via Runtime Execution</a> introduces a lightweight, broadly applicable evaluation that tests whether models can reason at the codebase level."
 
   - date: "June 2025"
-    content: "I will be starting a Postdoc with <a href='https://www.cs.unc.edu/~mbansal' target='_blank'>Mohit Bansal</a> at the University of North Carolina, Chapel Hill from Fall 2025! Looking forward to lots of collaborations with the amazing students and faculty of UNC NLP and UNC CS!"
+    content: "🎉 I will be starting a Postdoc with <a href='https://www.cs.unc.edu/~mbansal' target='_blank'>Mohit Bansal</a> at the University of North Carolina, Chapel Hill from Fall 2025! Looking forward to lots of collaborations with the amazing students and faculty of UNC NLP and UNC CS!"
 
   - date: "June 2025"
-    content: "Successfully defended PhD thesis 'Aligning Knowledge Modules with Language Models'. Many thanks to my advisor <a href='https://seominjoon.github.io/' target='_blank'>Minjoon Seo</a> and the committee members, <a href='https://armancohan.com/' target='_blank'>Arman Cohan</a>, <a href='https://mp2893.com/' target='_blank'>Edward Choi</a>, <a href='https://eunsol.github.io/' target='_blank'>Eunsol Choi</a>, and <a href='https://jamesthorne.com/' target='_blank'>James Thorne</a>!"
+    content: "🎓 Successfully defended PhD thesis 'Aligning Knowledge Modules with Language Models'. Many thanks to my advisor <a href='https://seominjoon.github.io/' target='_blank'>Minjoon Seo</a> and the committee members, <a href='https://armancohan.com/' target='_blank'>Arman Cohan</a>, <a href='https://mp2893.com/' target='_blank'>Edward Choi</a>, <a href='https://eunsol.github.io/' target='_blank'>Eunsol Choi</a>, and <a href='https://jamesthorne.com/' target='_blank'>James Thorne</a>!"
   
-  - date: "June 2025"
-    content: "New preprint! <a href='https://arxiv.org/abs/2506.15480' target='_blank'>Context-Informed Grounded Supervision</a> introduces a new supervision method to enhance grounding ability in text and vision-language domain."
-
   - date: "May 2025"
-    content: "Joining Microsoft Research as a Research Intern for Summer 2025. I'll be working on enhancing LLM code understanding!"
+    content: "🎉 Joining Microsoft Research as a Research Intern for Summer 2025. I'll be working on enhancing LLM code understanding!"
 
   - date: "March 2025"
-    content: "<a href='https://arxiv.org/abs/2410.01380' target='_blank'>Knowledge Entropy Decay during Language Model Pretraining Hinders New Knowledge Acquisition</a> wins best paper award at KnowFM 2025!"
+    content: "🏆 <a href='https://arxiv.org/abs/2410.01380' target='_blank'>Knowledge Entropy Decay during Language Model Pretraining Hinders New Knowledge Acquisition</a> wins best paper award at KnowFM 2025!"
 
   - date: "January 2025"
-    content: "<a href='https://arxiv.org/abs/2410.01380' target='_blank'>Knowledge Entropy Decay during Language Model Pretraining Hinders New Knowledge Acquisition</a> has been selected as a ICLR 2025 Oral!"
+    content: "📄 <a href='https://arxiv.org/abs/2410.01380' target='_blank'>Knowledge Entropy Decay</a>, which shows that models rely on an increasingly narrow subset of their internal knowledge as pretraining progresses and that this hinders new knowledge acquisition, is accepted to ICLR 2025 (Oral)!"
 
   - date: "January 2025"
-    content: "<a href='https://arxiv.org/abs/2505.00023v1' target='_blank'>COrg: Generating Answers from Complex, Interrelated Contexts</a> has been accepted to NACCL 2025!"
+    content: "📄 <a href='https://arxiv.org/abs/2505.00023v1' target='_blank'>COrg</a>, which organizes interdependent evidence across sources to generate answers from complex, interrelated contexts, is accepted to NAACL 2025!"
 
   - date: "January 2025"
-    content: "Two papers (<a href='https://arxiv.org/abs/2410.01380' target='_blank'>Knowledge Entropy Decay during Language Model Pretraining Hinders New Knowledge Acquisition</a>, <a href='https://arxiv.org/abs/2410.07571' target='_blank'>How Does Vision-Language Adaptation Impact the Safety of Vision Language Models?</a>) accepted to ICLR 2025!"
+    content: "📄 Two papers accepted to ICLR 2025: <a href='https://arxiv.org/abs/2410.01380' target='_blank'>Knowledge Entropy Decay</a>, on why models struggle to acquire new knowledge as pretraining progresses, and <a href='https://arxiv.org/abs/2410.07571' target='_blank'>How Does Vision-Language Adaptation Impact the Safety of VLMs?</a>, on how adapting LLMs to vision weakens their safety behavior and how to mitigate it."
 
-  - date: "December 2024"
-    content: "<a href='https://arxiv.org/abs/2409.02685' target='_blank'>RouterRetriever: Exploring the Benefits of Routing over Multiple Expert Embedding Models</a> has been accepted to AAAI 2025!"
-
-  - date: "September 2024"
-    content: "<a href='https://arxiv.org/abs/2305.18952' target='_blank'>Exploring the Practicality of Generative Retrieval on Dynamic Corpora</a> has been accepted to EMNLP 2024!"
-
-  - date: "October 2024"
-    content: "Joining Tencent AI (US) as a Research Intern for Winter 2024. I'll be working on hybrid models (linear models + attention-based models) to enhance recall ability with high efficiency!"
- 
-  - date: "August 2024"
-    content: "<a href='https://arxiv.org/abs/2311.09069' target='_blank'>How Well Do Large Language Models Truly Ground?</a> wins best student paper award at KnowledgeNLP 2024!"
-
-  - date: "June 2024"
-    content: "<a href='https://arxiv.org/abs/2402.14334' target='_blank'>INSTRUCTIR: A Benchmark for Instruction Following of Information Retrieval Models</a> has been accepted to KnowledgeNLP 2024 Oral!"
-
-  - date: "May 2024"
-    content: "<a href='https://arxiv.org/abs/2403.09024' target='_blank'>Semiparametric Token-Sequence Co-Supervision</a> has been accepted to ACL 2024!"
-
-  - date: "May 2024"
-    content: "Joining Adobe Research as a Research Intern for Summer 2024. I'll be working on enhancing answering over complex, interrelated contexts!"
- 
-  - date: "March 2024"
-    content: "Two papers (<a href='https://arxiv.org/abs/2311.09069' target='_blank'>How Well Do Large Language Models Truly Ground?</a> and <a href='https://arxiv.org/abs/2311.08329' target='_blank'>KTRL+F: Knowledge-Augmented In-Document Search</a>) has been accepted to ACL 2024!"
-
-  - date: "January 2024"
-    content: "<a href='https://arxiv.org/abs/2305.14877' target='_blank'>Improving Probability-based Prompt Selection Through Unified Evaluation and Analysis</a> has been accepted to TACL 2024!"
-
-  - date: "November 2023"
-    content: "New preprint! <a href='https://arxiv.org/abs/2311.09765' target='_blank'>Back to Basics: A Simple Recipe for Improving Out-of-Domain Retrieval in Dense Encoders</a> introduces a simple yet effective recipes to improve out-of-domain retrieval performance in dense encoders."
-
-  - date: "July 2023"
-    content: "New preprint! <a href='https://arxiv.org/abs/2307.02682' target='_blank'>Zero-Shot Dense Video Captioning by Jointly Optimizing Text and Moment</a> introduces ZeroTA, a novel method for dense video captioning in a zero-shot manner."
-
-  - date: "May 2023"
-    content: "Joining Allen Institute for AI (AI2) as a Research Intern for Summer 2023. I'll be working on enhancing retrieval models on out-of-domain!"
- 
-  - date: "May 2023"
-    content: "<a href='https://arxiv.org/abs/2210.02068' target='_blank'>Nonparametric Decoding for Generative Retrieval</a> has been accepted to ACL Findings 2023!"
- 
-  - date: "February 2023"
-    content: "<a href='https://arxiv.org/abs/2306.12570' target='_blank'>Local 3D Editing via 3D Distillation of CLIP Knowledge</a> has been accepted to CVPR 2023!"
-
-   
-  - date: "February 2023"
-    content: "Graduated with M.S. from KAIST and started PhD program"
- 
-  - date: "October 2022"
-    content: "<a href='https://arxiv.org/abs/2204.13596' target='_blank'>Generative Multi-hop Retrieval</a> has been accepted to EMNLP 2022 Oral!"
-
-  - date: "August 2021"
-    content: "<a href='https://arxiv.org/abs/2104.08041' target='_blank'>Cost-effective End-to-end Information Extraction for Semi-structured Document Images</a> has been accepted to EMNLP 2021 (Short)!"
-
-  - date: "March 2021"
-    content: "Started M.S. program at KAIST Language & Knowledge Lab"

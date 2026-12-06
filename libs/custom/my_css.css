@@ -324,6 +324,195 @@ h4 {
   margin-top: 5px;
 }
 
+/* ================ Top bar (nav left, icon links right) ================ */
+.site-topbar {
+  position: sticky;
+  top: 0;
+  z-index: 99;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  padding: 14px 0 10px 0;
+  border-bottom: 1px solid #eee;
+}
+
+.topbar-nav a {
+  text-transform: uppercase;
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: .2rem;
+  margin-right: 30px;
+  color: #222;
+  text-decoration: none;
+  line-height: 3rem;
+}
+
+.topbar-nav a:hover {
+  color: #33C3F0;
+}
+
+.topbar-links {
+  display: flex;
+  align-items: center;
+}
+
+.topbar-links > span {
+  position: relative;
+  margin-left: 6px;
+  cursor: pointer;
+}
+
+.topbar-links .fa {
+  font-size: 22px;
+  color: #222;
+  transition: color .15s;
+}
+
+.topbar-links > span:hover .fa {
+  color: #33C3F0;
+}
+
+/* Email tooltip: shown on hover, or kept open after a click/tap */
+.email-tooltip {
+  display: none;
+  position: absolute;
+  top: 115%;
+  right: 0;
+  white-space: nowrap;
+  background: #222;
+  color: #fff;
+  font-size: 1.3rem;
+  letter-spacing: 0;
+  padding: 6px 10px;
+  border-radius: 4px;
+  z-index: 100;
+}
+
+.email-tooltip::before {
+  content: "";
+  position: absolute;
+  top: -5px;
+  right: 7px;
+  border-width: 0 5px 5px 5px;
+  border-style: solid;
+  border-color: transparent transparent #222 transparent;
+}
+
+.email-toggle:hover .email-tooltip,
+.email-toggle.open .email-tooltip {
+  display: block;
+}
+
+@media (max-width: 549px) {
+  .site-topbar {
+    display: block;
+  }
+  .topbar-nav a {
+    margin-right: 18px;
+  }
+  .topbar-links {
+    margin-top: 4px;
+  }
+  .topbar-links > span {
+    margin-left: 0;
+    margin-right: 8px;
+  }
+}
+
+/* ================ Name block ================ */
+.site-name {
+  font-size: 3.6rem;
+  font-weight: 600;
+  letter-spacing: -.05rem;
+  margin-bottom: 2px;
+}
+
+.site-title {
+  color: #666;
+  font-size: 1.6rem;
+  margin-bottom: 18px;
+}
+
+/* ================ About (photo floated right, text wraps) ================ */
+.about-section {
+  border-top: none;
+  padding-top: 4rem;
+  line-height: 1.7;
+}
+
+.profile-img {
+  float: right;
+  width: 220px;
+  max-width: 40%;
+  margin: 0 0 15px 28px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 549px) {
+  .profile-img {
+    float: none;
+    display: block;
+    width: 200px;
+    max-width: 100%;
+    margin: 0 auto 20px auto;
+  }
+}
+
+/* ================ Job Market Notice ================ */
+.job-market-notice {
+  background: #f0fafd;
+  border-left: 4px solid #33C3F0;
+  border-radius: 4px;
+  padding: 12px 16px;
+  margin-bottom: 20px;
+  line-height: 1.6;
+}
+
+.job-market-notice b {
+  color: #1f8cc4;
+}
+
+/* ================ Publication Tabs ================ */
+ul.tab-nav.pub-tabs {
+  border-bottom: none;
+  padding-left: 0;
+  margin-bottom: 20px;
+}
+
+ul.tab-nav.pub-tabs li {
+  margin-right: 8px;
+}
+
+ul.tab-nav.pub-tabs li .button {
+  height: 32px;
+  line-height: 30px;
+  padding: 0 16px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: .05rem;
+  color: #555;
+  border: 1px solid #ccc;
+  border-radius: 16px;
+  background: #fff;
+  margin-bottom: 8px;
+  cursor: pointer;
+}
+
+ul.tab-nav.pub-tabs li .button:hover {
+  color: #1f8cc4;
+  border-color: #33C3F0;
+}
+
+ul.tab-nav.pub-tabs li .active.button {
+  color: #fff;
+  background: #33C3F0;
+  border: 1px solid #33C3F0;
+  font-weight: 600;
+}
+
 /* ================ Vitae Summary ================ */
 .vitae-summary {
   padding: 20px 0;

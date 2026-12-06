@@ -6,7 +6,7 @@ $(document).ready(function() {
       $body = $('body'),
       $window = $(window),
       $popoverLink = $('[data-popover]'),
-      navOffsetTop = $nav.offset().top,
+      navOffsetTop = $nav.length ? $nav.offset().top : 0,
       $document = $(document),
       entityMap = {
         "&": "&amp;",
@@ -33,12 +33,21 @@ $(document).ready(function() {
         menu = target;
     $target = $(target);
     $('html, body').stop().animate({
-        'scrollTop': $target.offset().top-40
+        'scrollTop': $target.offset().top - ($('.site-topbar').outerHeight() || 40) - 10
     }, 0, 'swing', function () {
         window.location.hash = target;
         $(document).on("scroll", onScroll);
     });
   }
+
+  // Email icon: click/tap toggles the tooltip; clicking elsewhere closes it
+  $('.email-toggle').on('click', function(e) {
+    e.stopPropagation();
+    $(this).toggleClass('open');
+  });
+  $document.on('click', function() {
+    $('.email-toggle').removeClass('open');
+  });
 
   function openPopover(e) {
     e.preventDefault()

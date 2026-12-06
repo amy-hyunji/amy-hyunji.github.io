@@ -1,0 +1,37 @@
+{% comment %}
+  Renders a list of papers grouped into Peer-Reviewed / Preprint, then by year.
+  Usage: {% include paper_list.html papers=some_paper_array %}
+{% endcomment %}
+
+{% assign accepted_papers = include.papers | where_exp: "paper", "paper.venue != 'Preprint'" %}
+{% assign preprint_papers = include.papers | where: "venue", "Preprint" %}
+
+{% if accepted_papers.size > 0 %}
+<div class="publication-category">
+  <h6 class="category-header">Peer-Reviewed</h6>
+  {% assign accepted_by_year = accepted_papers | group_by: "year" | sort: "name" | reverse %}
+  {% for year_group in accepted_by_year %}
+  <div class="year-subsection">
+    <h6 class="year-subheader">{{ year_group.name }}</h6>
+    {% for paper in year_group.items %}
+      {% include paper_item.html paper=paper %}
+    {% endfor %}
+  </div>
+  {% endfor %}
+</div>
+{% endif %}
+
+{% if preprint_papers.size > 0 %}
+<div class="publication-category">
+  <h6 class="category-header">Preprint</h6>
+  {% assign preprints_by_year = preprint_papers | group_by: "year" | sort: "name" | reverse %}
+  {% for year_group in preprints_by_year %}
+  <div class="year-subsection">
+    <h6 class="year-subheader">{{ year_group.name }}</h6>
+    {% for paper in year_group.items %}
+      {% include paper_item.html paper=paper %}
+    {% endfor %}
+  </div>
+  {% endfor %}
+</div>
+{% endif %}

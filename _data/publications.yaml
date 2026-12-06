@@ -6,6 +6,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2610.06750"
     selected: y
+    tags: [models]
 
   - title: "Defending Against Dormant Poisoning Attacks Across Language and Multimodal Agents"
     authors: "Wonjun Lee, Vaidehi Patil, Zaid Khan, Yue Zhang, <b><u>Hyunji Lee</u></b>, Suhyun Kim, Mohit Bansal"
@@ -13,6 +14,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2610.24379"
     selected: y
+    tags: [models]
 
   - title: "MINTEVAL: Evaluating Memory under Multi-Target Interference in Long-Horizon Agent Systems"
     authors: "<b><u>Hyunji Lee</u></b>*, Justin Chih-Yao Chen*, Joykirat Singh, Zaid Khan, Elias Stengel-Eskin, Mohit Bansal"
@@ -20,13 +22,15 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2605.18565"
     selected: y
+    tags: [datasets]
 
   - title: "Agent-BRACE: Decoupling Beliefs from Actions in Long-Horizon Tasks via Verbalized State Uncertainty"
-    authors: "Joykirat Singh, Zaid Khan, Archiki Prasad, Justin Chih-Yao Chen, Akshay Nambi, <b><u>Hyunji Lee</u></b>, Elias Stengel-Eskin, Mohit Bansall"
+    authors: "Joykirat Singh, Zaid Khan, Archiki Prasad, Justin Chih-Yao Chen, Akshay Nambi, <b><u>Hyunji Lee</u></b>, Elias Stengel-Eskin, Mohit Bansal"
     venue: "Preprint"
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2605.11436"
     selected: y
+    tags: [models]
 
   - title: "AVSD: Adaptive-View Self-Distillation by Balancing Consensus and Teacher-Specific Privileged Signals"
     authors: "Duy Nguyen, Hanqi Xiao, Archiki Prasad, Zaid Khan, Anirban Das, Austin Zhang, Sambit Sahu, <b><u>Hyunji Lee</u></b>, Elias Stengel-Eskin, Mohit Bansal"
@@ -34,6 +38,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2605.20643"
     selected: y
+    tags: [models]
 
   - title: "CRAG-MM-Diagnostics: Enabling Stage-Wise Analysis of Knowledge-Intensive VQA"
     authors: "Hanseok Oh, Parishad BehnamGhader, Benno Krojer, <b><u>Hyunji Lee</u></b>, Paul Liang, Siva Reddy, Verna Dankers"
@@ -41,6 +46,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2607.21155"
     selected: y
+    tags: [datasets]
 
   - title: "EgoMemReason: A Memory-Driven Reasoning Benchmark for Long-Horizon Egocentric Video Understanding"
     authors: "Ziyang Wang*, Yue Zhang*, Shoubin Yu, Ce Zhang, Zengqi Zhao, Jaehong Yoon,  <b><u>Hyunji Lee</u></b>, Gedas Bertasius, Mohit Bansal"
@@ -48,6 +54,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2605.09874"
     selected: y
+    tags: [datasets]
 
   - title: "Conflict-Resolving and Sharpness-Aware Minimization for Generalized Knowledge Editing with Multiple Updates"
     authors: "Duy Nguyen, Hanqi Xiao, Archiki Prasad, Elias Stengel-Eskin, <b><u>Hyunji Lee</u></b>, Mohit Bansal"
@@ -55,6 +62,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2602.03696"
     selected: y
+    tags: [models]
 
   - title: "Playing Along: Learning a Double-Agent Defender for Belief Steering via Theory of Mind"
     authors: "Hanqi Xiao*, Vaidehi Patil*, Zaid Khan, <b><u>Hyunji Lee</u></b>, Elias Stengel-Eskin, Mohit Bansal"
@@ -62,6 +70,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2604.11666"
     selected: y
+    tags: [systems]
 
   - title: "A History-Aware Visually Grounded Critic for Computer Use Agents"
     authors: "Jaewoo Lee, Zaid Khan, Archiki Prasad, Justin Chih-Yao Chen, Supriyo Chakraborty, Kartik Balasubramaniam, Sambit Sahu, Elias Stengel-Eskin, <b><u>Hyunji Lee</u></b>, Mohit Bansal"
@@ -69,6 +78,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2606.11078"
     selected: y
+    tags: [datasets]
 
   - title: "Debug or Regenerate? Test-Guided Selection for LLM Code Repair"
     authors: "Atharv Kulkarni, Archiki Prasad, Vivek Srikumar, Elias Stengel-Eskin, <b><u>Hyunji Lee</u></b>, Mohit Bansal"
@@ -76,6 +86,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2606.11078"
     selected: y
+    tags: [systems]
 
   - title: "Balancing Faithfulness and Performance in Reasoning via Multi-Listener Soft Execution"
     authors: "Nithin Sivakumaran, Shoubin Yu, <b><u>Hyunji Lee</u></b>, Yue Zhang, Ali Payani, Mohit Bansal, Elias Stengel-Eskin"
@@ -83,6 +94,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/pdf/2602.16154"
     selected: y
+    tags: [models]
 
 
   - title: "MERRIN: A Benchmark for Multimodal Evidence Retrieval and Reasoning in Noisy Web Environments"
@@ -91,6 +103,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2604.13418"
     selected: y
+    tags: [datasets]
 
   - title: "Multimodal Fact-Level Attribution for Verifiable Reasoning"
     authors: "David Wan*, Han Wang*, Ziyang Wang, Elias Stengel-Eskin, <b><u>Hyunji Lee</u></b>, Mohit Bansal"
@@ -98,6 +111,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2602.11509"
     selected: y
+    tags: [systems]
 
   - title: "Generalized correctness models: Learning calibrated and model-agnostic correctness predictors from historical patterns"
     authors: "Hanqi Xiao, Vaidehi Patil, <b><u>Hyunji Lee</u></b>, Elias Stengel-Eskin, Mohit Bansal"
@@ -105,6 +119,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2509.24988"
     selected: y
+    tags: [models]
 
   - title: "Can Large Language Models Keep Up? Benchmarking Online Adaptation to Continual Knowledge Streams"
     authors: "Jiyeon Kim*, <b><u>Hyunji Lee*</u></b>, Dylan Zhou*, Sue Hyun Park, Seunghyun Yoon, Trung Bui, Franck Dernoncourt, Sungmin Cha, Minjoon Seo"
@@ -112,6 +127,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2603.07392"
     selected: y
+    tags: [datasets]
 
   - title: "Gistify! Codebase-Level Understanding via Runtime Execution"
     authors: "<b><u>Hyunji Lee*</u></b>, Minseon Kim, Chinmay Singh, Matheus Pereira, Atharv Sonwane, Isadora White, Elias Stengel-Eskin, Mohit Bansal, Zhengyan Shi, Alessandro Sordoni, Marc-Alexandre Côté, Xingdi Yuan, Lucas Caccia*"
@@ -119,6 +135,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2510.26790"
     selected: y
+    tags: [datasets]
 
   - title: "BugPilot: Complex Bug Generation for Efficient Learning of SWE Skills"
     authors: "Atharv Sonwane*, Isadora White*, <b><u>Hyunji Lee</u></b>, Matheus Pereira, Lucas Caccia, Minseon Kim, Zhengyan Shi, Chinmay Singh, Alessandro Sordoni, Marc-Alexandre Côté, Xingdi Yuan"
@@ -126,6 +143,7 @@ papers:
     year: "2025"
     paper_pdf: "https://arxiv.org/abs/2510.19898"
     selected: y
+    tags: [datasets]
 
   - title: "Differential Information Distribution: A Bayesian Perspective on Direct Preference Optimization"
     authors: "Yunjae Won, <b><u>Hyunji Lee</u></b>, Hyeonbin Hwang, Minjoon Seo"
@@ -133,6 +151,7 @@ papers:
     year: "2025"
     paper_pdf: "https://arxiv.org/abs/2505.23761"
     selected: y
+    tags: [models]
 
   - title: "Understanding and Enhancing Mamba-Transformer Hybrids for Memory Recall and Language Modeling"
     authors: "<b><u>Hyunji Lee</u></b>, Wenhao Yu, Hongming Zhang, Kaixin Ma, Jiyeon Kim, Dong Yu, Minjoon Seo"
@@ -140,6 +159,7 @@ papers:
     year: "2025"
     paper_pdf: "https://arxiv.org/abs/2510.26912"
     selected: y
+    tags: [models]
 
   - title: "Instruction Tuning with and without Context: Behavioral Shifts and Downstream Impact"
     authors: "<b><u>Hyunji Lee</u></b>, Seunghyun Yoon, Yunjae Won, Hanseok Oh, Geewook Kim, Trung Bui, Franck Dernoncourt, Elias Stengel-Eskin, Mohit Bansal, Minjoon Seo"
@@ -147,6 +167,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2506.15480"
     selected: y
+    tags: [models]
 
   - title: "COrg: Generating Answers from Complex, Interrelated Contexts"
     authors: "<b><u>Hyunji Lee</u></b>, Franck Dernoncourt, Trung Bui, Seunghyun Yoon"
@@ -154,6 +175,7 @@ papers:
     year: "2025"
     paper_pdf: "https://arxiv.org/abs/2505.00023v1"
     selected: y
+    tags: [systems]
  
   - title: "How Does Vision-Language Adaptation Impact the Safety of Vision Language Models?"
     authors: "Seongyun Lee*, Geewook Kim*, Jiyeon Kim*, <b><u>Hyunji Lee</u></b>, Hoyeon Chang, Sue Hyun Park, Minjoon Seo"
@@ -161,6 +183,7 @@ papers:
     year: "2025"
     paper_pdf: "https://arxiv.org/abs/2410.07571"
     selected: y
+    tags: [models]
 
   - title: "Knowledge Entropy Decay during Language Model Pretraining Hinders New Knowledge Acquisition"
     authors: "Jiyeon Kim*, <b><u>Hyunji Lee*</u></b>, Hyowon Cho, Joel Jang, Hyeonbin Hwang, Seungpil Won, Youbin Ahn, Dohaeng Lee, Minjoon Seo"
@@ -170,6 +193,7 @@ papers:
     code: "https://github.com/kaistAI/Knowledge-Entropy"
     awards: "Best Paper, Towards Knowledgeable Foundation Models @AAAI 2025 Workshop"
     selected: y
+    tags: [models]
       
   - title: "RouterRetriever: Exploring the Benefits of Routing over Multiple Expert Embedding Models"
     authors: "<b><u>Hyunji Lee</u></b>, Luca Soldani, Arman Cohan, Minjoon Seo, Kyle Lo"
@@ -178,6 +202,7 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2409.02685"
     code: "https://github.com/amy-hyunji/RouterRetriever"
     selected: y
+    tags: [systems]
   - title: "Exploring the practicality of generative retrieval on dynamic corpora"
     year: "2024"
     authors: "Chaeeun Kim*, Soyoung Yoon*, <b><u>Hyunji Lee</u></b>, Joel Jang, Minjoon Seo"
@@ -185,6 +210,7 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2305.18952"
     code: ""
     selected: y
+    tags: [systems]
 
   - title: "Semiparametric Token-Sequence Co-Supervision"
     authors: "<b><u>Hyunji Lee*</u></b>, Doyoung Kim*, Jihoon Jun, Sejune Joo, Joel Jang, Kyung-Woon On, Minjoon Seo"
@@ -193,6 +219,7 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2403.09024"
     code: "https://github.com/kaistAI/Semiparametric_Token-Sequence_Co-Supervision"
     selected: y
+    tags: [systems]
 
   - title: "InstructIR: A Benchmark for Instruction Following of Information Retrieval Models"
     authors: "Hanseok Oh, <b><u>Hyunji Lee</u></b>, Seonghyeon Ye, Haebin Shin, Hansol Jang, Changwook Jun, Minjoon Seo"
@@ -201,6 +228,7 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2402.14334"
     code: "https://github.com/kaistAI/InstructIR"
     selected: y
+    tags: [systems]
 
   - title: "Improving Probability-based Prompt Selection Through Unified Evaluation and Analysis"
     authors: "Sohee Yang, Jonghyeon Kim, Joel Jang, Seonghyeon Ye, <b><u>Hyunji Lee</u></b>, Minjoon Seo"
@@ -209,6 +237,7 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2305.14877"
     code: "https://github.com/soheeyang/unified-prompt-selection"
     selected: y
+    tags: [models]
 
   - title: "How Well Do Large Language Models Truly Ground?"
     authors: "<b><u>Hyunji Lee*</u></b>, Sejune Joo*, Chaeeun Kim, Joel Jang, Doyoung Kim, Kyung-Woon On, Minjoon Seo"
@@ -218,6 +247,7 @@ papers:
     awards: "Best Student Paper, Knowledge-Augmented NLP Workshop @ACL 2024"
     code: "https://github.com/kaistAI/How-Well-Do-LLMs-Truly-Ground"
     selected: y
+    tags: [models]
 
   - title: "KTRL+F: Knowledge-Augmented In-Document Search"
     authors: "Hanseok Oh*, Haebin Shin*, Miyoung Ko, <b><u>Hyunji Lee</u></b>, Minjoon Seo"
@@ -226,6 +256,7 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2311.08329"
     code: ""
     selected: y
+    tags: [datasets]
 
   - title: "Back to Basics: A Simple Recipe for Improving Out-of-Domain Retrieval in Dense Encoders"
     authors: "<b><u>Hyunji Lee</u></b>, Luca Soldani, Arman Cohan, Minjoon Seo, Kyle Lo"
@@ -234,6 +265,7 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2311.09765"
     code: "https://github.com/amy-hyunji/lora-for-retrieval"
     selected: y
+    tags: [systems]
 
   - title: "Zero-Shot Dense Video Captioning by Jointly Optimizing Text and Moment"
     authors: "Yongrae Jo, Seongyun Lee, Aiden SJ Lee, <b><u>Hyunji Lee</u></b>, Hanseok Oh, Minjoon Seo"
@@ -242,6 +274,7 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2307.02682"
     code: ""
     selected: y
+    tags: [models]
 
 
   - title: "Local 3D Editing via 3D Distillation of CLIP Knowledge"
@@ -251,6 +284,7 @@ papers:
     paper_pdf: "https://arxiv.org/abs/2306.12570"
     code: "https://github.com/junhahyung/LENeRF_public"
     selected: y
+    tags: [models]
 
   - title: "Nonparametric Decoding for Generative Retrieval"
     authors: "<b><u>Hyunji Lee</u></b>, Jaeyoung Kim, Hoyeon Chang, Hanseok Oh, Sohee Yang, Vlad Karpukhin, Yi Lu, Minjoon Seo"
@@ -259,6 +293,7 @@ papers:
     paper_pdf: "http://arxiv.org/abs/2210.02068"
     code: "https://github.com/amy-hyunji/Contextualized-Generative-Retrieval"
     selected: y
+    tags: [systems]
 
   - title: "Generative Multi-hop Retrieval"
     year: "2022"
@@ -268,6 +303,7 @@ papers:
     code: "https://github.com/amy-hyunji/Generative-Multihop-Retrieval"
     awards: "Finalist, Qualcomm Innovation Fellowship 2023"
     selected: y
+    tags: [systems]
 
   - title: "Cost-effective End-to-end Information Extraction for Semi-structured Document Images"
     year: "2021"
@@ -275,3 +311,4 @@ papers:
     venue: "EMNLP 2021 (short)"
     paper_pdf: "https://arxiv.org/abs/2104.08041"
     selected: y
+    tags: [systems]
