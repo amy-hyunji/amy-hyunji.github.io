@@ -78,7 +78,7 @@ papers:
     year: "2026"
     paper_pdf: "https://arxiv.org/abs/2606.11078"
     selected: y
-    tags: [datasets]
+    tags: [systems]
 
   - title: "Debug or Regenerate? Test-Guided Selection for LLM Code Repair"
     authors: "Atharv Kulkarni, Archiki Prasad, Vivek Srikumar, Elias Stengel-Eskin, <b><u>Hyunji Lee</u></b>, Mohit Bansal"
