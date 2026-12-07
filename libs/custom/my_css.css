@@ -416,6 +416,16 @@ h4 {
   line-height: 1.7;
 }
 
+.research-levels {
+  list-style: disc;
+  margin: 6px 0 6px 0;
+  padding-left: 1.4em;
+}
+
+.research-levels li {
+  margin-bottom: 2px;
+}
+
 .profile-img {
   float: right;
   width: 200px;
